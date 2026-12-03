@@ -47,8 +47,7 @@ async function removestaticadbanner(id) {
     let request = await httpRequest2('../controllers/removestaticadbanner', id ? getparamm() : null, null, 'json');
     
     // Show notification based on the result
-    fetchstaticadbanners()
-    return notification(request.message);
+    return completeTableDelete(request, fetchstaticadbanners)
     
 }
 

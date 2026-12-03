@@ -52,10 +52,7 @@ async function viewexpensesremove(id) {
 
     let request = await httpRequest2('../controllers/removetenant', id ? getparamm() : null, null, 'json');
     
-    // Show notification based on the result
-    document.getElementById('tabledata').innerHTML = ''
-    // viewexpensesFormSubmitHandler()
-    return notification(request.message);
+    return completeTableDelete(request, fetchviewexpensess)
     
 }
 

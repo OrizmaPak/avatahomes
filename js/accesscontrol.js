@@ -264,8 +264,7 @@ async function removeaccesscontrol(id) {
     let request = await httpRequest2('../controllers/removevisacountries', id ? getparamm() : null, null, 'json');
     
     // Show notification based on the result
-    fetchaccesscontrols()
-    return notification(request.message);
+    return completeTableDelete(request, fetchaccesscontrols)
     
 }
 

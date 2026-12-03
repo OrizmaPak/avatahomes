@@ -48,8 +48,7 @@ async function removecopyright(id) {
     let request = await httpRequest2('../controllers/removecopyright', id ? getparamm() : null, null, 'json');
     
     // Show notification based on the result
-    fetchcopyrights()
-    return notification(request.message);
+    return completeTableDelete(request, fetchcopyrights)
     
 }
 

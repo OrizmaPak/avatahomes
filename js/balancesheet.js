@@ -47,8 +47,7 @@ async function removebalancesheet(id) {
     let request = await httpRequest2('../controllers/removevisacountries', id ? getparamm() : null, null, 'json');
     
     // Show notification based on the result
-    fetchbalancesheet()
-    return notification(request.message);
+    return completeTableDelete(request, fetchbalancesheet)
     
 }
 

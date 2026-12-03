@@ -13,6 +13,17 @@ function validateForm(formm, ids=null) {
 
 }
 
+async function completeTableDelete(request, reloadTable) {
+    if (!request?.status) {
+        notification(request?.message || 'Unable to delete the record.', 0)
+        return false
+    }
+
+    notification(request.message || 'Record deleted successfully!', 1)
+    if (typeof reloadTable === 'function') await reloadTable()
+    return true
+}
+
 function updateImage(event, id='logoFrame') {
     const input = event.target;
     if (input.files && input.files[0]) {

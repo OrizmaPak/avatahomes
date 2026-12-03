@@ -47,8 +47,7 @@ async function removepartners(id) {
     let request = await httpRequest2('../controllers/removepartners', id ? getparamm() : null, null, 'json');
     
     // Show notification based on the result
-    fetchpartnerss()
-    return notification(request.message);
+    return completeTableDelete(request, fetchpartnerss)
     
 }
 

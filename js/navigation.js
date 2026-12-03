@@ -47,8 +47,7 @@ async function removenavigation(id) {
     let request = await httpRequest2('../controllers/removenavigation', id ? getparamm() : null, null, 'json');
     
     // Show notification based on the result
-    fetchnavigations()
-    return notification(request.message);
+    return completeTableDelete(request, fetchnavigations)
     
 }
 

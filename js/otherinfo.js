@@ -47,8 +47,7 @@ async function removeotherinfo(id) {
     let request = await httpRequest2('../controllers/removeotherinfo', id ? getparamm() : null, null, 'json');
     
     // Show notification based on the result
-    fetchotherinfos()
-    return notification(request.message);
+    return completeTableDelete(request, fetchotherinfos)
     
 }
 

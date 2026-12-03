@@ -48,8 +48,7 @@ async function removevisaprocessingcountries(id) {
     let request = await httpRequest2('../controllers/removevisacountries', id ? getparamm() : null, null, 'json');
     
     // Show notification based on the result
-    fetchvisaprocessingcountriess()
-    return notification(request.message);
+    return completeTableDelete(request, fetchvisaprocessingcountriess)
     
 }
 

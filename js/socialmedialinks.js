@@ -48,8 +48,7 @@ async function removesocialmedialinks(id) {
     let request = await httpRequest2('../controllers/removesocialmedialinks', id ? getparamm() : null, null, 'json');
     
     // Show notification based on the result
-    fetchsocialmedialinkss()
-    return notification(request.message);
+    return completeTableDelete(request, fetchsocialmedialinkss)
     
 }
 
