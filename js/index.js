@@ -385,11 +385,9 @@ function toggleNavigation() {
     const navigation =  document.getElementById('navigation')
     if(navigation){
         if(navigation.classList.contains('show')) {
-            navigation.style.width = isDeviceMobile() ? '250px' : (80/100 * screen.availWidth ) + 'px'
             navigation.classList.remove('show')
         }
         else {
-            navigation.style.width = '0'
             navigation.classList.add('show')
         }
     }

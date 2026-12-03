@@ -17,7 +17,7 @@ if(!isset($_SESSION["wuseremail"]))
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Avata Homes Dashboard</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="./css/index.css?v=20261028d">
+    <link rel="stylesheet" href="./css/index.css?v=20261203a">
     <link rel="stylesheet" href="./css/css_vanilla.css?v=20260219c">
     <link rel="stylesheet" href="./css/floorplans.css?v=20261007b">
     <link rel="stylesheet" href="./css/dashboard.css?v=20261022a">
@@ -77,8 +77,8 @@ if(!isset($_SESSION["wuseremail"]))
 
 <body class="dashboard-theme"> 
 
-    <main class="h-screen bg-primary/10">
-        <div class="h-full">
+    <main class="app-shell h-screen bg-primary/10">
+        <div class="app-shell-inner h-full">
 
             <!-- header -->
             <header> 
@@ -117,8 +117,8 @@ if(!isset($_SESSION["wuseremail"]))
                 </div>
             </header>
             <button id="installBtn" class="hidden">Install App</button>
-            <section>
-                <div class="xl:flex h-screen relative">
+            <section class="app-content">
+                <div class="app-layout xl:flex h-screen relative">
                     <!-- navigation -->
                     <nav id="navigation" class="dashboard-nav fixed top-0 left-0 z-40 lg:relative lg:z-0 w-4/5 xl:w-[250px] xl:flex-none h-full bg-white border-r border-gray-200/50 pb-14">
                         <div class="overflow-y-auto overflow-x-hidden h-full">
@@ -238,9 +238,9 @@ if(!isset($_SESSION["wuseremail"]))
                             </ul>
                         </div>
                     </nav>
-                    <section class="flex-1 min-w-0 flex flex-col justify-between pb-14">
+                    <section class="workspace-pane flex-1 min-w-0 flex flex-col justify-between pb-14">
                         <!-- content area -->
-                        <div  class="overflow-y-auto overflow-x-hidden h-full">
+                        <div class="workspace-scroll overflow-y-auto overflow-x-hidden h-full">
                             <div class="xl:w-5/6 3xl:w-3/5 w-full mx-auto mt-5 p-5 xl:p-0" id="workspace"></div>
                         </div>
                         <footer class="mt-5 p-5 xl:p-0">
