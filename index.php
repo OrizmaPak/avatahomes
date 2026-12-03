@@ -17,7 +17,7 @@ if(!isset($_SESSION["wuseremail"]))
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Avata Homes Dashboard</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="./css/index.css?v=20261203a">
+    <link rel="stylesheet" href="./css/index.css?v=20261203b">
     <link rel="stylesheet" href="./css/css_vanilla.css?v=20260219c">
     <link rel="stylesheet" href="./css/floorplans.css?v=20261007b">
     <link rel="stylesheet" href="./css/dashboard.css?v=20261022a">
